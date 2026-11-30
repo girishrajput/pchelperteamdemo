@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "IT & Server Room Management",
+  description: "Professional server room setup and IT management from PCHelperTeam keeps Los Angeles business systems fast, cool and secure. Call for a free server room review.",
+  alternates: { canonical: "/services/it-server-rooms/" },
+  openGraph: {
+    title: "IT & Server Room Management | PCHelperTeam",
+    description: "Professional server room setup and IT management from PCHelperTeam keeps Los Angeles business systems fast, cool and secure. Call for a free server room review.",
+    url: "/services/it-server-rooms/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "IT & Server Room Management | PCHelperTeam",
+    description: "Professional server room setup and IT management from PCHelperTeam keeps Los Angeles business systems fast, cool and secure. Call for a free server room review.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

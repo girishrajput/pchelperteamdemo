@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Emergency IT Support in Los Angeles",
+  description: "Need urgent IT help? PCHelperTeam provides emergency computer and network support in Los Angeles, with a 5 minute average response. Call now for immediate help.",
+  alternates: { canonical: "/services/emergency-urgent-response/" },
+  openGraph: {
+    title: "Emergency IT Support in Los Angeles | PCHelperTeam",
+    description: "Need urgent IT help? PCHelperTeam provides emergency computer and network support in Los Angeles, with a 5 minute average response. Call now for immediate help.",
+    url: "/services/emergency-urgent-response/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Emergency IT Support in Los Angeles | PCHelperTeam",
+    description: "Need urgent IT help? PCHelperTeam provides emergency computer and network support in Los Angeles, with a 5 minute average response. Call now for immediate help.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

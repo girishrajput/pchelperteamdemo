@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Data & Cybersecurity Services in LA",
+  description: "Protect your LA business with PCHelperTeam data and cybersecurity services: threat protection, secure backups and 24/7 monitoring. Call for free review.",
+  alternates: { canonical: "/services/data-cyber-security/" },
+  openGraph: {
+    title: "Data & Cybersecurity Services in LA | PCHelperTeam",
+    description: "Protect your LA business with PCHelperTeam data and cybersecurity services: threat protection, secure backups and 24/7 monitoring. Call for free review.",
+    url: "/services/data-cyber-security/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Data & Cybersecurity Services in LA | PCHelperTeam",
+    description: "Protect your LA business with PCHelperTeam data and cybersecurity services: threat protection, secure backups and 24/7 monitoring. Call for free review.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

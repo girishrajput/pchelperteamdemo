@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Managed IT Services in Los Angeles",
+  description: "Streamline operations with PCHelperTeam managed IT: proactive monitoring, helpdesk and security for LA businesses. Call for free managed IT consultation.",
+  alternates: { canonical: "/services/managed-it-solutions/" },
+  openGraph: {
+    title: "Managed IT Services in Los Angeles | PCHelperTeam",
+    description: "Streamline operations with PCHelperTeam managed IT: proactive monitoring, helpdesk and security for LA businesses. Call for free managed IT consultation.",
+    url: "/services/managed-it-solutions/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Managed IT Services in Los Angeles | PCHelperTeam",
+    description: "Streamline operations with PCHelperTeam managed IT: proactive monitoring, helpdesk and security for LA businesses. Call for free managed IT consultation.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

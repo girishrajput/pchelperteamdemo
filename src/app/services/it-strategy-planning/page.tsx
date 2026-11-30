@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "IT Strategy & Planning Services",
+  description: "Elevate your business with a strategic IT plan from PCHelperTeam: budgeting, roadmaps and technology planning for Los Angeles companies. Book a consultation.",
+  alternates: { canonical: "/services/it-strategy-planning/" },
+  openGraph: {
+    title: "IT Strategy & Planning Services | PCHelperTeam",
+    description: "Elevate your business with a strategic IT plan from PCHelperTeam: budgeting, roadmaps and technology planning for Los Angeles companies. Book a consultation.",
+    url: "/services/it-strategy-planning/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "IT Strategy & Planning Services | PCHelperTeam",
+    description: "Elevate your business with a strategic IT plan from PCHelperTeam: budgeting, roadmaps and technology planning for Los Angeles companies. Book a consultation.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

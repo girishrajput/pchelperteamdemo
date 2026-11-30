@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Data Recovery & Password Retrieval",
+  description: "Lost files or locked out? PCHelperTeam offers reliable data recovery and password retrieval in West Los Angeles. Call now to get your information back safely.",
+  alternates: { canonical: "/services/data-recovery-password-retrieval/" },
+  openGraph: {
+    title: "Data Recovery & Password Retrieval | PCHelperTeam",
+    description: "Lost files or locked out? PCHelperTeam offers reliable data recovery and password retrieval in West Los Angeles. Call now to get your information back safely.",
+    url: "/services/data-recovery-password-retrieval/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Data Recovery & Password Retrieval | PCHelperTeam",
+    description: "Lost files or locked out? PCHelperTeam offers reliable data recovery and password retrieval in West Los Angeles. Call now to get your information back safely.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

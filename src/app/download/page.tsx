@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Download Remote Support Tools",
+  description: "Download PCHelperTeam remote support tools so our West Los Angeles technicians can securely fix your computer or network issue fast. Get connected in minutes.",
+  alternates: { canonical: "/download/" },
+  openGraph: {
+    title: "Download Remote Support Tools | PCHelperTeam",
+    description: "Download PCHelperTeam remote support tools so our West Los Angeles technicians can securely fix your computer or network issue fast. Get connected in minutes.",
+    url: "/download/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Download Remote Support Tools | PCHelperTeam",
+    description: "Download PCHelperTeam remote support tools so our West Los Angeles technicians can securely fix your computer or network issue fast. Get connected in minutes.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import Image from "next/image";
 import InnerHeader from '@/components/InnerHeader';

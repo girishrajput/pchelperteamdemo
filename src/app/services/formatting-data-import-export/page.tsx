@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Data Import & Export Services",
+  description: "Streamline your business with efficient data formatting, import and export from PCHelperTeam. Safe, accurate transfers for Los Angeles companies. Call for help.",
+  alternates: { canonical: "/services/formatting-data-import-export/" },
+  openGraph: {
+    title: "Data Import & Export Services | PCHelperTeam",
+    description: "Streamline your business with efficient data formatting, import and export from PCHelperTeam. Safe, accurate transfers for Los Angeles companies. Call for help.",
+    url: "/services/formatting-data-import-export/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Data Import & Export Services | PCHelperTeam",
+    description: "Streamline your business with efficient data formatting, import and export from PCHelperTeam. Safe, accurate transfers for Los Angeles companies. Call for help.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

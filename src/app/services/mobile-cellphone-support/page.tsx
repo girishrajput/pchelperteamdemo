@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Mobile & Cellphone Support in LA",
+  description: "Stay connected with expert mobile and cellphone support from PCHelperTeam in West LA. We fix, set up and secure phones and tablets. Call for quick help.",
+  alternates: { canonical: "/services/mobile-cellphone-support/" },
+  openGraph: {
+    title: "Mobile & Cellphone Support in LA | PCHelperTeam",
+    description: "Stay connected with expert mobile and cellphone support from PCHelperTeam in West LA. We fix, set up and secure phones and tablets. Call for quick help.",
+    url: "/services/mobile-cellphone-support/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Mobile & Cellphone Support in LA | PCHelperTeam",
+    description: "Stay connected with expert mobile and cellphone support from PCHelperTeam in West LA. We fix, set up and secure phones and tablets. Call for quick help.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

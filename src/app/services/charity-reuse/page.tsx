@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "IT Charity & Equipment Reuse",
+  description: "Make a difference with PCHelperTeam charity and reuse: we donate refurbished computers to people in need in Los Angeles. Donate your equipment with us today.",
+  alternates: { canonical: "/services/charity-reuse/" },
+  openGraph: {
+    title: "IT Charity & Equipment Reuse | PCHelperTeam",
+    description: "Make a difference with PCHelperTeam charity and reuse: we donate refurbished computers to people in need in Los Angeles. Donate your equipment with us today.",
+    url: "/services/charity-reuse/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "IT Charity & Equipment Reuse | PCHelperTeam",
+    description: "Make a difference with PCHelperTeam charity and reuse: we donate refurbished computers to people in need in Los Angeles. Donate your equipment with us today.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "About Our LA IT Support Team",
+  description: "Meet PCHelperTeam, the West Los Angeles IT support team helping homes and businesses with repair, security and managed IT for 25+ years. Get to know us today.",
+  alternates: { canonical: "/about/" },
+  openGraph: {
+    title: "About Our LA IT Support Team | PCHelperTeam",
+    description: "Meet PCHelperTeam, the West Los Angeles IT support team helping homes and businesses with repair, security and managed IT for 25+ years. Get to know us today.",
+    url: "/about/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "About Our LA IT Support Team | PCHelperTeam",
+    description: "Meet PCHelperTeam, the West Los Angeles IT support team helping homes and businesses with repair, security and managed IT for 25+ years. Get to know us today.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { CheckCircle2 } from 'lucide-react';
 import Image from "next/image";

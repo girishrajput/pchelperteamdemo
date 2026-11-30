@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Secure Data Destruction Services",
+  description: "Securely destroy and format drives and storage media with PCHelperTeam in Los Angeles. Protect sensitive information before disposal. Call for service.",
+  alternates: { canonical: "/services/data-destruction-medium-formatting/" },
+  openGraph: {
+    title: "Secure Data Destruction Services | PCHelperTeam",
+    description: "Securely destroy and format drives and storage media with PCHelperTeam in Los Angeles. Protect sensitive information before disposal. Call for service.",
+    url: "/services/data-destruction-medium-formatting/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Secure Data Destruction Services | PCHelperTeam",
+    description: "Securely destroy and format drives and storage media with PCHelperTeam in Los Angeles. Protect sensitive information before disposal. Call for service.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

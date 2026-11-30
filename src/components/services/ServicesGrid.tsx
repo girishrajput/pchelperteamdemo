@@ -45,7 +45,7 @@ export default function ServicesGrid() {
           const IconComponent = item.icon;
 
           return (
-            <Link 
+            <Link prefetch={false} 
               key={item.title} 
               href="#"
               className="block group"

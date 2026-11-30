@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Device & IT Asset Management",
+  description: "Track, secure and maintain every computer and device with PCHelperTeam device and asset management for Los Angeles businesses. Call to optimize your operations.",
+  alternates: { canonical: "/services/device-asset-management/" },
+  openGraph: {
+    title: "Device & IT Asset Management | PCHelperTeam",
+    description: "Track, secure and maintain every computer and device with PCHelperTeam device and asset management for Los Angeles businesses. Call to optimize your operations.",
+    url: "/services/device-asset-management/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Device & IT Asset Management | PCHelperTeam",
+    description: "Track, secure and maintain every computer and device with PCHelperTeam device and asset management for Los Angeles businesses. Call to optimize your operations.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

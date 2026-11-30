@@ -75,7 +75,7 @@ const Footer = () => {
           {/* Column 1: Brand & Social */}
           <div className="flex flex-col gap-8">
             <div>
-              <Link href="/">
+              <Link prefetch={false} href="/">
                 <Image
                   src="/images/footer-logo.png"
                   alt="Logo"
@@ -91,7 +91,7 @@ const Footer = () => {
               <h3 className="text-white font-bold text-lg mb-4">Follow Us</h3>
               <div className="flex gap-2">
                 {SOCIAL_LINKS.map((social) => (
-                  <Link
+                  <Link prefetch={false}
                     key={social.name}
                     href={social.href}
                     target="_blank"
@@ -112,7 +112,7 @@ const Footer = () => {
             <ul className="space-y-2 text-[14px]">
               {SERVICES_LINKS.map((link) => (
                 <li key={link.name}>
-                  <Link href={link.href} className="hover:text-white transition-colors">
+                  <Link prefetch={false} href={link.href} className="hover:text-white transition-colors">
                     {link.name}
                   </Link>
                 </li>
@@ -126,7 +126,7 @@ const Footer = () => {
             <ul className="space-y-2 text-[14px]">
               {QUICK_LINKS.map((link) => (
                 <li key={link.name}>
-                  <Link href={link.href} className="hover:text-white transition-colors">
+                  <Link prefetch={false} href={link.href} className="hover:text-white transition-colors">
                     {link.name}
                   </Link>
                 </li>
@@ -161,7 +161,7 @@ const Footer = () => {
             </div>
 
             <div className="flex flex-col gap-3 pt-4">
-              <Link
+              <Link prefetch={false}
                 href="/contact"
                 className="bg-primary text-white text-center font-bold py-3 px-6 rounded text-sm uppercase tracking-wide hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2"
               >
@@ -180,14 +180,14 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="pt-4 mt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-[10px] uppercase tracking-[0.2em] text-gray-dark gap-4">
+        <div className="pt-4 mt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-[10px] uppercase tracking-[0.2em] text-gray-400 gap-4">
           <p>
             Copyright © {new Date().getFullYear()} PCHelperTeam | Design by{' '}
-            <Link href="https://www.texource.com/" target="_blank" rel="noopener" className='text-white hover:underline'>TeXource</Link>
+            <Link prefetch={false} href="https://www.texource.com/" target="_blank" rel="noopener" className='text-white hover:underline'>TeXource</Link>
             {' – '}
-            <Link href="https://pchelperteam.com/" target="_blank" rel="noopener" className='text-white hover:underline'>PCHelperTeam</Link>
+            <Link prefetch={false} href="https://pchelperteam.com/" target="_blank" rel="noopener" className='text-white hover:underline'>PCHelperTeam</Link>
             {' – '}
-            <Link href="https://www.linkedin.com/in/soroush-sabzi/" target="_blank" rel="noopener" className='text-white hover:underline'>Soroush Sabzi</Link>
+            <Link prefetch={false} href="https://www.linkedin.com/in/soroush-sabzi/" target="_blank" rel="noopener" className='text-white hover:underline'>Soroush Sabzi</Link>
           </p>
           <p className="flex items-center gap-1">
             Designed with <span className="text-primary">❤</span> Girish.

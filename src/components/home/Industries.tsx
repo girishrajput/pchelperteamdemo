@@ -34,7 +34,7 @@ export default function IndustriesSection() {
             Our expertise spans multiple sectors, providing smart solutions that drive growth and efficiency. 
             From startups to established businesses, we make an impact everywhere.
           </p>
-          <Link href="/contact" className="group flex items-center gap-2 bg-primary hover:bg-black text-white font-semibold py-4 px-8 rounded-lg transition-all shadow-lg w-48">
+          <Link prefetch={false} href="/contact" className="group flex items-center gap-2 bg-primary hover:bg-black text-white font-semibold py-4 px-8 rounded-lg transition-all shadow-lg w-48">
             Get a Quote 
             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
           </Link>

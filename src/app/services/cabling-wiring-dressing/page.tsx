@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Network Cabling & Wiring Services",
+  description: "Reliable network cabling, wiring and cable dressing for Los Angeles offices and homes from PCHelperTeam. Clean, professional installs. Call for a free estimate.",
+  alternates: { canonical: "/services/cabling-wiring-dressing/" },
+  openGraph: {
+    title: "Network Cabling & Wiring Services | PCHelperTeam",
+    description: "Reliable network cabling, wiring and cable dressing for Los Angeles offices and homes from PCHelperTeam. Clean, professional installs. Call for a free estimate.",
+    url: "/services/cabling-wiring-dressing/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Network Cabling & Wiring Services | PCHelperTeam",
+    description: "Reliable network cabling, wiring and cable dressing for Los Angeles offices and homes from PCHelperTeam. Clean, professional installs. Call for a free estimate.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "IT Equipment Recycling in LA",
+  description: "Support sustainability with secure IT and e-waste recycling from PCHelperTeam in LA. We responsibly recycle old computers and electronics. Schedule a pickup.",
+  alternates: { canonical: "/services/recycling/" },
+  openGraph: {
+    title: "IT Equipment Recycling in LA | PCHelperTeam",
+    description: "Support sustainability with secure IT and e-waste recycling from PCHelperTeam in LA. We responsibly recycle old computers and electronics. Schedule a pickup.",
+    url: "/services/recycling/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "IT Equipment Recycling in LA | PCHelperTeam",
+    description: "Support sustainability with secure IT and e-waste recycling from PCHelperTeam in LA. We responsibly recycle old computers and electronics. Schedule a pickup.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

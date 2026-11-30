@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Data Flow & Access Management",
+  description: "Optimize operations with efficient data flow and secure access management from PCHelperTeam for Los Angeles businesses. Call us to streamline your IT systems.",
+  alternates: { canonical: "/services/data-flow-access/" },
+  openGraph: {
+    title: "Data Flow & Access Management | PCHelperTeam",
+    description: "Optimize operations with efficient data flow and secure access management from PCHelperTeam for Los Angeles businesses. Call us to streamline your IT systems.",
+    url: "/services/data-flow-access/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Data Flow & Access Management | PCHelperTeam",
+    description: "Optimize operations with efficient data flow and secure access management from PCHelperTeam for Los Angeles businesses. Call us to streamline your IT systems.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

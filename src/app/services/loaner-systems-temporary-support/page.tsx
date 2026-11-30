@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Loaner Systems & Temporary IT Support",
+  description: "Keep working while we fix it. PCHelperTeam provides loaner computers and temporary IT support for Los Angeles businesses. Call us to arrange a loaner system.",
+  alternates: { canonical: "/services/loaner-systems-temporary-support/" },
+  openGraph: {
+    title: "Loaner Systems & Temporary IT Support | PCHelperTeam",
+    description: "Keep working while we fix it. PCHelperTeam provides loaner computers and temporary IT support for Los Angeles businesses. Call us to arrange a loaner system.",
+    url: "/services/loaner-systems-temporary-support/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Loaner Systems & Temporary IT Support | PCHelperTeam",
+    description: "Keep working while we fix it. PCHelperTeam provides loaner computers and temporary IT support for Los Angeles businesses. Call us to arrange a loaner system.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

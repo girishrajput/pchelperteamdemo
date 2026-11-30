@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Contact PCHelperTeam in West LA",
+  description: "Contact PCHelperTeam at 2370 Westwood Blvd in Los Angeles for IT support, computer repair and managed services. Call (310) 360-5060 or send us a message today.",
+  alternates: { canonical: "/contact/" },
+  openGraph: {
+    title: "Contact PCHelperTeam in West LA | PCHelperTeam",
+    description: "Contact PCHelperTeam at 2370 Westwood Blvd in Los Angeles for IT support, computer repair and managed services. Call (310) 360-5060 or send us a message today.",
+    url: "/contact/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Contact PCHelperTeam in West LA | PCHelperTeam",
+    description: "Contact PCHelperTeam at 2370 Westwood Blvd in Los Angeles for IT support, computer repair and managed services. Call (310) 360-5060 or send us a message today.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import { MapPin, Phone, Mail } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader'
 

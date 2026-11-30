@@ -22,7 +22,7 @@ const AboutSection = () => {
               place. PCHelperTeam is a team of experienced and friendly IT
               professionals.
             </p>
-            <button className="bg-[#FF4D24] text-white font-bold py-3 px-8 rounded-sm w-fit transition-transform hover:scale-105 active:scale-95">
+            <button className="bg-[#D9381E] text-white font-bold py-3 px-8 rounded-sm w-fit transition-transform hover:scale-105 active:scale-95">
               Read More
             </button>
           </div>
@@ -37,7 +37,7 @@ const AboutSection = () => {
 
               </div>
               <div className="max-w-md">
-                <h3 className="text-xl font-bold text-gray-900 mb-2 mt-2 underline decoration-[#FF4D24] decoration-2 underline-offset-4 lg:no-underline">Hardware</h3>
+                <h2 className="text-xl font-bold text-gray-900 mb-2 mt-2 underline decoration-[#FF4D24] decoration-2 underline-offset-4 lg:no-underline">Hardware</h2>
                 <p className="text-gray-500 leading-relaxed">
                   We will come to you and investigate all the aspects of your
                   environment and objectives and design a system and we will
@@ -53,7 +53,7 @@ const AboutSection = () => {
                 <Code className="w-10 h-10 text-[#FF4D24]" />
               </div>
               <div className="max-w-md">
-                <h3 className="text-xl font-bold text-gray-900 mb-2 mt-2 underline decoration-[#FF4D24] decoration-2 underline-offset-4 lg:no-underline">Software</h3>
+                <h2 className="text-xl font-bold text-gray-900 mb-2 mt-2 underline decoration-[#FF4D24] decoration-2 underline-offset-4 lg:no-underline">Software</h2>
                 <p className="text-gray-500 leading-relaxed">
                   We will figure out exactly what you like to be able to do and
                   what your needs are. We will design the most efficient routes
@@ -68,7 +68,7 @@ const AboutSection = () => {
                 <Wifi className="w-10 h-10 text-[#FF4D24]" />
               </div>
               <div className="max-w-md">
-                <h3 className="text-xl font-bold text-gray-900 mb-2 mt-2 underline decoration-[#FF4D24] decoration-2 underline-offset-4 lg:no-underline">Network</h3>
+                <h2 className="text-xl font-bold text-gray-900 mb-2 mt-2 underline decoration-[#FF4D24] decoration-2 underline-offset-4 lg:no-underline">Network</h2>
                 <p className="text-gray-500 leading-relaxed">
                   We will put it together and make it all work in your small or
                   big network. Whether if your concern is to access your

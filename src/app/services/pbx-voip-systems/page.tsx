@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "PBX & VoIP Phone Systems in LA",
+  description: "Improve business communication with PBX and VoIP phone systems installed and supported by PCHelperTeam in Los Angeles. Call us for a free phone system quote.",
+  alternates: { canonical: "/services/pbx-voip-systems/" },
+  openGraph: {
+    title: "PBX & VoIP Phone Systems in LA | PCHelperTeam",
+    description: "Improve business communication with PBX and VoIP phone systems installed and supported by PCHelperTeam in Los Angeles. Call us for a free phone system quote.",
+    url: "/services/pbx-voip-systems/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "PBX & VoIP Phone Systems in LA | PCHelperTeam",
+    description: "Improve business communication with PBX and VoIP phone systems installed and supported by PCHelperTeam in Los Angeles. Call us for a free phone system quote.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

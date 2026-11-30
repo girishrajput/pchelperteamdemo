@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Hardware & Software Upgrades in LA",
+  description: "Boost speed and security with expert hardware and software upgrades from PCHelperTeam for Los Angeles homes and businesses. Call for an upgrade quote.",
+  alternates: { canonical: "/services/hardware-software-upgrades/" },
+  openGraph: {
+    title: "Hardware & Software Upgrades in LA | PCHelperTeam",
+    description: "Boost speed and security with expert hardware and software upgrades from PCHelperTeam for Los Angeles homes and businesses. Call for an upgrade quote.",
+    url: "/services/hardware-software-upgrades/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Hardware & Software Upgrades in LA | PCHelperTeam",
+    description: "Boost speed and security with expert hardware and software upgrades from PCHelperTeam for Los Angeles homes and businesses. Call for an upgrade quote.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

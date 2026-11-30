@@ -30,7 +30,7 @@ const Header = () => {
       <div className="flex items-center justify-between p-4 max-w-7xl mx-auto h-20">
 
         {/* Logo - Ensure /public/images/pc-helper-logo.png exists */}
-        <Link href="/" className="relative">
+        <Link prefetch={false} href="/" className="relative">
           <Image
             src="/images/pchelper-logo.png"
             className="w-full h-auto"
@@ -47,7 +47,7 @@ const Header = () => {
           <ul className="flex items-center gap-8 font-medium">
             {navLinks.map((link) => (
               <li key={link.name}>
-                <Link
+                <Link prefetch={false}
                   href={link.href}
                   className="hover:text-primary transition-colors duration-200"
                 >
@@ -56,7 +56,7 @@ const Header = () => {
               </li>
             ))}
             <li>
-              <Link
+              <Link prefetch={false}
                 href="/contact"
                 className="bg-primary text-white px-5 py-2.5 rounded-lg hover:bg-black transition-all font-bold"
               >
@@ -94,13 +94,13 @@ const Header = () => {
           <ul className="flex flex-col gap-6 font-bold text-2xl text-gray-800">
             {navLinks.map((link) => (
               <li key={link.name} className="border-b border-gray-100 pb-4">
-                <Link href={link.href} onClick={() => setIsMobileOpen(false)}>
+                <Link prefetch={false} href={link.href} onClick={() => setIsMobileOpen(false)}>
                   {link.name}
                 </Link>
               </li>
             ))}
             <li className="mt-4">
-              <Link
+              <Link prefetch={false}
                 href="/contact"
                 onClick={() => setIsMobileOpen(false)}
                 className="block bg-primary text-white text-center py-4 rounded-xl shadow-lg active:scale-95 transition-transform"

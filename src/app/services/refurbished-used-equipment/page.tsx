@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Refurbished Computers & Equipment",
+  description: "Save money with high-quality refurbished and used computers and IT equipment from PCHelperTeam in LA, tested and supported. Call to find your next system.",
+  alternates: { canonical: "/services/refurbished-used-equipment/" },
+  openGraph: {
+    title: "Refurbished Computers & Equipment | PCHelperTeam",
+    description: "Save money with high-quality refurbished and used computers and IT equipment from PCHelperTeam in LA, tested and supported. Call to find your next system.",
+    url: "/services/refurbished-used-equipment/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Refurbished Computers & Equipment | PCHelperTeam",
+    description: "Save money with high-quality refurbished and used computers and IT equipment from PCHelperTeam in LA, tested and supported. Call to find your next system.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

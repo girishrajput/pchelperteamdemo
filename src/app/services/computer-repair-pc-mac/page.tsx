@@ -1,3 +1,26 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "PC & Mac Computer Repair in LA",
+  description: "Fast, reliable PC and Mac repair in West Los Angeles from PCHelperTeam. Virus removal, hardware fixes, backups and 24/7 support. Call for same-day help.",
+  alternates: { canonical: "/services/computer-repair-pc-mac/" },
+  openGraph: {
+    title: "PC & Mac Computer Repair in LA | PCHelperTeam",
+    description: "Fast, reliable PC and Mac repair in West Los Angeles from PCHelperTeam. Virus removal, hardware fixes, backups and 24/7 support. Call for same-day help.",
+    url: "/services/computer-repair-pc-mac/",
+    siteName: "PCHelperTeam",
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/android-chrome-512x512.png", width: 512, height: 512, alt: "PCHelperTeam logo" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "PC & Mac Computer Repair in LA | PCHelperTeam",
+    description: "Fast, reliable PC and Mac repair in West Los Angeles from PCHelperTeam. Virus removal, hardware fixes, backups and 24/7 support. Call for same-day help.",
+    images: ["/android-chrome-512x512.png"],
+  },
+};
+
 import React from 'react';
 import { Settings, Headset } from 'lucide-react';
 import InnerHeader from '@/components/InnerHeader';

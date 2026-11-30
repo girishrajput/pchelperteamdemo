@@ -229,7 +229,7 @@ export default function CreativeTabs() {
               const IconComponent = item.icon;
 
               return (
-                <Link
+                <Link prefetch={false}
                   key={item.title}
                   href={`/services/${slugify(item.title)}`}
                   className="block group"

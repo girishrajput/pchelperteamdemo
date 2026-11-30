@@ -1,17 +1,35 @@
 'use client';
 
 import { Mail, Phone, MessageSquare, User } from 'lucide-react';
-import { sendEmail } from '../../app/actions';
 import Link from 'next/link';
 
 export default function ContactSection() {
 
   async function handleAction(formData: FormData) {
-    const result = await sendEmail(formData);
-    if (result.success) {
-      alert("Email sent to Girish!");
-    } else {
-      alert("Error: " + result.error);
+    formData.set('page_url', window.location.href);
+    try {
+      const res = await fetch('/send-mail.php', {
+        method: 'POST',
+        body: formData,
+        headers: { Accept: 'application/json' },
+      });
+      let data: { success?: boolean; message?: string } = {};
+      try {
+        data = await res.json();
+      } catch {
+        // Non-JSON reply (e.g. PHP not available on this host)
+      }
+      if (res.ok && data.success) {
+        alert(data.message || "Thanks! Your message has been sent.");
+      } else {
+        alert(
+          "Error: " +
+            (data.message ||
+              "could not send your message. Please call (310) 360-5060 or try again.")
+        );
+      }
+    } catch {
+      alert("Error: network problem. Please check your connection and try again.");
     }
   }
 
@@ -42,7 +60,7 @@ export default function ContactSection() {
 
           <div className="flex gap-4">
       {socialLinks.map(({ Icon, href, label }, idx) => (
-        <Link
+        <Link prefetch={false}
           key={idx}
           href={href}
           aria-label={label}
@@ -62,6 +80,15 @@ export default function ContactSection() {
             </h3>
 
             <form action={handleAction} className="space-y-4">
+              {/* Honeypot: hidden from humans, filled by bots */}
+              <input
+                name="company_fax"
+                type="text"
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                className="hidden"
+              />
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <input
                   name="name"
@@ -95,7 +122,8 @@ export default function ContactSection() {
                 />
               </div>
 
-              <select name="service" className={inputStyles}>
+              <label htmlFor="service-select" className="sr-only">Select your Industry</label>
+              <select id="service-select" name="service" aria-label="Select your Industry" className={inputStyles}>
                 <option value="Select your Industry">Select your Industry</option>
     <option value="Accounting">Accounting</option>
     <option value="Architecture">Architecture</option>
