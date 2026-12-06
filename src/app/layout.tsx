@@ -95,7 +95,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={calibri.className}>
+    <html lang="en" className={calibri.className} suppressHydrationWarning>
       <body className={`${calibri.className} antialiased`} 
         suppressHydrationWarning={true}>
         <Header />

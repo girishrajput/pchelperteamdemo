@@ -37,6 +37,8 @@ const QUICK_LINKS = [
   { name: "Services", href: "/services" },
   { name: "Industries", href: "/industries" },
   { name: "Contact", href: "/contact" },
+  { name: "Privacy Policy", href: "/privacy-policy" },
+  { name: "Terms of Use", href: "/terms-of-use" },
 ];
 
 const SOCIAL_LINKS = [
@@ -189,9 +191,19 @@ const Footer = () => {
             {' – '}
             <Link prefetch={false} href="https://www.linkedin.com/in/soroush-sabzi/" target="_blank" rel="noopener" className='text-white hover:underline'>Soroush Sabzi</Link>
           </p>
-          <p className="flex items-center gap-1">
-            Designed with <span className="text-primary">❤</span> Girish.
-          </p>
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            <Link prefetch={false} href="/privacy-policy" className="text-gray-300 hover:text-white hover:underline transition-colors">
+              Privacy Policy
+            </Link>
+            <span aria-hidden="true" className="text-gray-600">|</span>
+            <Link prefetch={false} href="/terms-of-use" className="text-gray-300 hover:text-white hover:underline transition-colors">
+              Terms of Use
+            </Link>
+            <span aria-hidden="true" className="text-gray-600">|</span>
+            <p className="flex items-center gap-1">
+              Designed By PCHelperTeam.
+            </p>
+          </div>
         </div>
       </footer>
 

@@ -12,12 +12,12 @@ import {
 import Link from 'next/link';
 
 const industries = [
-  { name: "Accounting Firms", icon: Calculator },
-  { name: "Funds & Family Offices", icon: Home },
-  { name: "Healthcare and Science", icon: Headset },
-  { name: "Financial Institutions", icon: Landmark },
-  { name: "Law Firms", icon: Scale },
-  { name: "Real Estate", icon: Building2 },
+  { name: "Accounting Firms", icon: Calculator, href: "/contact?industry=Accounting" },
+  { name: "Funds & Family Offices", icon: Home, href: "/contact?industry=Funds%20or%20Family%20Offices" },
+  { name: "Healthcare and Science", icon: Headset, href: "/industries/healthcare" },
+  { name: "Financial Institutions", icon: Landmark, href: "/contact?industry=Financial%20Institutions" },
+  { name: "Law Firms", icon: Scale, href: "/contact?industry=Law" },
+  { name: "Real Estate", icon: Building2, href: "/industries/real-estate" },
 ];
 
 export default function IndustriesSection() {
@@ -43,8 +43,10 @@ export default function IndustriesSection() {
         {/* Right Side: Interactive Grid */}
         <div className="lg:w-1/2 grid grid-cols-2 md:grid-cols-3 gap-4">
           {industries.map((item, index) => (
-            <div 
-              key={index} 
+            <Link
+              key={index}
+              prefetch={false}
+              href={item.href}
               className="group flex flex-col items-center justify-center p-6 border-[1.5px] border-gray-light rounded-2xl aspect-square transition-all duration-300 hover:bg-primary hover:border-primary cursor-pointer shadow-sm hover:shadow-xl"
             >
               {/* Icon - Changes from Blue to White on Hover */}
@@ -53,7 +55,7 @@ export default function IndustriesSection() {
               <span className="text-center text-sm font-semibold text-gray-dark transition-colors duration-300 group-hover:text-white">
                 {item.name}
               </span>
-            </div>
+            </Link>
           ))}
         </div>
 

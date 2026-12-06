@@ -9,31 +9,37 @@ const SERVICE_DATA = [
     title: "Network",
     desc: "As cloud services rely on networks, PCHelperTeam’s IT network monitoring and control services are now essential for IT.",
     icon: Network,
+    href: "/services/cabling-wiring-dressing",
   },
   {
     title: "Help Desk",
     desc: "Maximizing service effectiveness, fixing issues, and promoting ongoing service innovation are PCHelperTeam’s round-the-clock support goals.",
     icon: Headset,
+    href: "/services/emergency-urgent-response",
   },
   {
     title: "An All-Inclusive Set of Cloud Tools",
     desc: "Receive managed cloud solutions for quick and accurate problem identification and diagnosis with us.",
     icon: Cloud,
+    href: "/services/cloud-access",
   },
   {
     title: "Co-Managed or Fully Managed Services",
     desc: "We will do as you ask! Entrust us with your IT management services, or let us collaborate with your IT experts.",
     icon: Settings,
+    href: "/services/managed-it-solutions",
   },
   {
     title: "Infrastructure",
     desc: "We ensures that your IT infrastructure is constantly optimized to deliver the dependable and highly accessible services that businesses require.",
     icon: HardDrive,
+    href: "/services/it-server-rooms",
   },
   {
     title: "Applications",
     desc: "By supporting software and on-premise installations, We Provide Solutions ensures that programs are always optimized.",
     icon: Layout,
+    href: "/services/hardware-software-upgrades",
   }
 ];
 
@@ -47,7 +53,7 @@ export default function ServicesGrid() {
           return (
             <Link prefetch={false} 
               key={item.title} 
-              href="#"
+              href={item.href}
               className="block group"
             >
               <motion.div

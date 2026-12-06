@@ -1,5 +1,6 @@
 import { Code, Cpu, Wifi } from 'lucide-react';
 import Image from 'next/image';
+import Link from 'next/link';
 
 const AboutSection = () => {
   return (
@@ -22,9 +23,13 @@ const AboutSection = () => {
               place. PCHelperTeam is a team of experienced and friendly IT
               professionals.
             </p>
-            <button className="bg-[#D9381E] text-white font-bold py-3 px-8 rounded-sm w-fit transition-transform hover:scale-105 active:scale-95">
+            <Link
+              prefetch={false}
+              href="/about"
+              className="inline-block bg-[#D9381E] text-white font-bold py-3 px-8 rounded-sm w-fit transition-transform hover:scale-105 active:scale-95"
+            >
               Read More
-            </button>
+            </Link>
           </div>
 
           {/* Services List */}

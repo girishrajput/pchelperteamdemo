@@ -2,6 +2,7 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import Script from 'next/script';
 import { Star } from 'lucide-react';
 
@@ -15,8 +16,8 @@ const PCHelperLanding = () => {
     const el = reviewsRef.current;
     if (!el) return;
     if (typeof IntersectionObserver === 'undefined') {
-      setIsMounted(true);
-      return;
+      const timer = window.setTimeout(() => setIsMounted(true), 0);
+      return () => window.clearTimeout(timer);
     }
     const observer = new IntersectionObserver(
       (entries) => {
@@ -88,7 +89,7 @@ const PCHelperLanding = () => {
               </p>
               <div className="mt-2 text-2xl font-bold text-gray-400">
                 <Link prefetch={false}  href="https://share.google/t8GcZpBTaoH5FJpQX" target="_blank" rel="noopener noreferrer">
-                  <img src="/images/google.svg" width="130" height="41" alt="Google" className='mx-auto md:mx-0' />
+                  <Image src="/images/google.svg" width={130} height={41} alt="Google" className='mx-auto md:mx-0' />
                 </Link>
               </div>
             </div>
@@ -125,7 +126,7 @@ const PCHelperLanding = () => {
               </p>
               <div className="mt-2 text-red-600 font-black text-3xl italic">
                 <Link prefetch={false} href="https://www.yelp.com/biz/pchelperteam-los-angeles-3" target="_blank" rel="noopener noreferrer">
-                  <img src="/images/yelp.svg" width="80" height="40" alt="Yelp" className='mx-auto md:mx-0 mb-5 md:mb-0' />
+                  <Image src="/images/yelp.svg" width={80} height={40} alt="Yelp" className='mx-auto md:mx-0 mb-5 md:mb-0' />
                 </Link>
               </div>
             </div>
