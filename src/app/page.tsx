@@ -25,12 +25,5 @@ import Landing from "../Landing/page";
 
 
 export default function Home() {
-  return (
-  
-      <main>
-
-        <Landing />
-       
-      </main>
-  );
+  return <Landing />;
 }

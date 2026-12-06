@@ -2,6 +2,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import { CheckCircle2, AlertCircle, Loader2, X } from "lucide-react";
+import { sendRecommendation } from "@/app/actions";
 
 interface RecommendModalProps {
   isOpen: boolean;
@@ -80,32 +81,17 @@ export default function RecommendModal({ isOpen, onClose }: RecommendModalProps)
     setFeedback("");
 
     const formData = new FormData();
-    formData.set("form_type", "recommend");
     formData.set("name", trimmedName);
     formData.set("friend_email", trimmedFriendEmail);
     formData.set("message", trimmedMessage);
     formData.set("company_fax", honeypot);
-    formData.set("page_url", window.location.href);
 
     try {
-      const res = await fetch("/send-mail.php", {
-        method: "POST",
-        body: formData,
-        headers: { Accept: "application/json" },
-      });
+      const result = await sendRecommendation(formData);
 
-      let data: { success?: boolean; message?: string } = {};
-      try {
-        data = await res.json();
-      } catch {
-        // Non-JSON reply (e.g. PHP not available on local dev server)
-      }
-
-      if (res.ok && data.success) {
+      if (result.success) {
         setStatus("success");
-        setFeedback(
-          data.message || "Thank you for recommending PCHelperTeam!"
-        );
+        setFeedback("Thank you for recommending PCHelperTeam!");
         resetForm();
         closeTimerRef.current = window.setTimeout(() => {
           handleClose();
@@ -113,7 +99,7 @@ export default function RecommendModal({ isOpen, onClose }: RecommendModalProps)
       } else {
         setStatus("error");
         setFeedback(
-          data.message ||
+          result.error ||
             "Could not send your recommendation right now. Please call (310) 360-5060 or try again."
         );
       }

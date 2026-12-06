@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 // import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import localFont from 'next/font/local'
+import Script from "next/script";
 
 import Header from "../components/Header";
 import Footer from "../components/Footer";
@@ -98,6 +99,9 @@ export default function RootLayout({
     <html lang="en" className={calibri.className} suppressHydrationWarning>
       <body className={`${calibri.className} antialiased`} 
         suppressHydrationWarning={true}>
+        <Script id="strip-extension-attrs" strategy="beforeInteractive">
+          {`(function(){var attrs=['bis_skin_checked','bis_register'];function clean(root){if(!root||!root.querySelectorAll)return;for(var i=0;i<attrs.length;i++){var a=attrs[i];if(root.hasAttribute&&root.hasAttribute(a))root.removeAttribute(a);var els=root.querySelectorAll('['+a+']');for(var j=0;j<els.length;j++)els[j].removeAttribute(a);}}clean(document.documentElement);if(typeof MutationObserver!=='undefined'){var obs=new MutationObserver(function(muts){for(var i=0;i<muts.length;i++){var t=muts[i].target;if(t&&t.nodeType===1){for(var k=0;k<attrs.length;k++){if(t.hasAttribute(attrs[k]))t.removeAttribute(attrs[k]);}}}});obs.observe(document.documentElement,{attributes:true,attributeFilter:attrs,subtree:true});window.addEventListener('load',function(){clean(document.documentElement);setTimeout(function(){obs.disconnect();},3000);},{once:true});}})();`}
+        </Script>
         <Header />
         <main className="pt-20">{children}</main>
         <Footer />

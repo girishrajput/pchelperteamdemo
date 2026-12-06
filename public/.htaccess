@@ -11,6 +11,17 @@
   </IfModule>
 </FilesMatch>
 
+# ---- Never serve secrets / env files ----
+<FilesMatch "^(resend-secret\.php|\.env.*)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
 # send-mail.php is intentionally allowed (contact form endpoint)
 
 # ---- Compression ----

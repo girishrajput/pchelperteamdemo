@@ -14,7 +14,7 @@ export const metadata = {
 // 2. Ensure the function is marked as default export properly
 export default function HomePage() {
   return (
-    <main>
+    <>
       <HeroSlider />
       <AboutSection />
       <WeOffer />
@@ -22,6 +22,6 @@ export default function HomePage() {
       <WhyPCHelper />
       {/* <DrivingResults /> */}
       <Industries />
-    </main>
+    </>
   )
 }

@@ -94,7 +94,7 @@ const PCHelperLanding = () => {
               </div>
             </div>
           </div>
-          <div className="w-full md:w-3/4 position-relative">
+          <div className="w-full md:w-3/4 relative">
             <div className="google-review-section min-h-[200px]">
               {isMounted && (
                 <div
@@ -103,11 +103,13 @@ const PCHelperLanding = () => {
                 />
               )}
             </div>
-            <div className="absolute inset-0 flex items-center justify-center">
-              <div className="text-gray-400 text-sm italic">
-                Loading reviews...
+            {!isMounted && (
+              <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+                <div className="text-gray-400 text-sm italic">
+                  Loading reviews...
+                </div>
               </div>
-            </div>
+            )}
           </div>
         </div>
 

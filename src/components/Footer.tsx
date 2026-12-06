@@ -13,7 +13,7 @@ import {
   Instagram, 
   Linkedin 
 } from 'lucide-react';
-import ContactSection from './home/ContactSection';
+import ContactSection from './ContactSection';
 import RecommendModal from './RecommendModal';
 
 // --- Configuration Constants ---

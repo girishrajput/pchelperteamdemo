@@ -16,7 +16,7 @@
 $resendApiKey = 'PASTE_YOUR_RESEND_API_KEY_HERE';
 // Until pchelperteam.com is VERIFIED in Resend (resend.com/domains), use the
 // test sender below: Resend then delivers only to the Resend account owner's
-// email (girishkumarlodhi7@gmail.com). Once the domain shows "Verified",
+// email (pcht.ss@gmail.com). Once the domain shows "Verified",
 // change this to: 'PCHelperTeam <no-reply@pchelperteam.com>'
 $resendFrom = 'PCHelperTeam <onboarding@resend.dev>';
 
@@ -32,7 +32,7 @@ $smtpFallbackHost = 'localhost';
 
 // --- Recipients ---
 $toEmail = 'info@pchelperteam.com';    // comma-separate for several inboxes
-$ccEmail = 'girishkumarlodhi7@gmail.com'; // optional copy, '' for none
+$ccEmail = 'pcht.ss@gmail.com'; // optional copy, '' for none
 
 // --- Sender shown on the email (must be on your own domain) ---
 $fromEmail = $smtpUser;
@@ -44,6 +44,20 @@ $timezone = 'America/Los_Angeles';
 // SMTP failures are written here (blocked from the web by .htaccess).
 // Contains server responses only - never passwords or message contents.
 $errorLog = __DIR__ . '/mail-error.log';
+
+// --- Optional secrets file (keeps the API key out of this file) ---
+// If resend-secret.php exists next to this script it may return an array with
+// RESEND_API_KEY, RESEND_FROM_EMAIL and RESEND_TO_EMAIL, which override the
+// values above. It is git-ignored and blocked from the web by .htaccess.
+$secretsFile = __DIR__ . '/resend-secret.php';
+if (is_file($secretsFile)) {
+    $secrets = include $secretsFile;
+    if (is_array($secrets)) {
+        if (!empty($secrets['RESEND_API_KEY']))    { $resendApiKey = $secrets['RESEND_API_KEY']; }
+        if (!empty($secrets['RESEND_FROM_EMAIL'])) { $resendFrom   = $secrets['RESEND_FROM_EMAIL']; }
+        if (!empty($secrets['RESEND_TO_EMAIL']))   { $toEmail = $secrets['RESEND_TO_EMAIL']; $ccEmail = ''; }
+    }
+}
 
 // =====================================================================
 // END CONFIGURATION
