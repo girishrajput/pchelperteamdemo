@@ -22,20 +22,12 @@ export const metadata: Metadata = {
 };
 
 import React from 'react';
-import { CheckCircle2 } from 'lucide-react';
 import Image from "next/image";
-import Link from 'next/link';
 import InnerHeader from '@/components/InnerHeader';
-
-const LOCATIONS = [
-  "Southern Malibu", "Bel Air", "Pacific Palisades", "Santa Monica", "Encino",
-  "West Los Angeles", "Beverly Hills", "West Hollywood", "Downtown LA",
-  "Culver City", "Mar Vista", "Palms", "Cheviot Hills", "Beverly Glen", "Venice", "Marina Del Rey"
-];
 
 const About = () => {
   return (
-    <main className="min-h-screen bg-white">
+    <div className="min-h-screen bg-white">
       <InnerHeader
         title="About Us"
         subtitle=""
@@ -71,7 +63,7 @@ const About = () => {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 };
 

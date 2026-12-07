@@ -108,7 +108,7 @@ const Contact = () => {
                       href={item.link}
                       // Open external map link in new tab, but phone/email in same window
                       target={item.link.startsWith('http') ? "_blank" : "_self"}
-                      // rel="noopener noreferrer"
+                      rel={item.link.startsWith('http') ? "noopener noreferrer" : undefined}
                       className="hover:text-primary transition-colors duration-200"
                     >
                       {item.title}

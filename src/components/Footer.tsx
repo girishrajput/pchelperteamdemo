@@ -172,6 +172,7 @@ const Footer = () => {
               </Link>
               
               <button 
+                type="button"
                 onClick={() => setShowModal(true)} 
                 className="bg-primary text-white text-center font-bold py-3 px-6 rounded text-sm uppercase tracking-wide hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2 cursor-pointer"
               >

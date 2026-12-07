@@ -21,12 +21,19 @@ export const metadata: Metadata = {
   },
 };
 
-import React from 'react'
+import InnerHeader from '@/components/InnerHeader';
+import TypeofService from '@/components/industries/health-care/TypeofService';
+import Faq from '@/components/industries/health-care/Faq';
 
-function page() {
+export default function HealthcarePage() {
   return (
-    <div>real-estate Marketing</div>
-  )
+    <>
+      <InnerHeader
+        title="Healthcare & Science IT Solutions"
+        subtitle="Supporting medical practices and labs with secure, compliant, and reliable IT systems."
+      />
+      <TypeofService />
+      <Faq />
+    </>
+  );
 }
-
-export default page

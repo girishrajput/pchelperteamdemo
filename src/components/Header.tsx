@@ -68,6 +68,7 @@ const Header = () => {
 
         {/* Mobile Hamburger Button */}
         <button
+          type="button"
           className="md:hidden p-2 z-50 focus:outline-none"
           onClick={() => setIsMobileOpen(!isMobileOpen)}
           aria-expanded={isMobileOpen}

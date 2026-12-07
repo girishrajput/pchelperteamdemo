@@ -206,7 +206,7 @@ export default function TermsOfUsePage() {
 
             <div className="bg-gray-100 border border-gray-light rounded-xl p-6 mt-4 space-y-2 text-sm">
               <p className="font-bold text-black text-base">PCHelperTeam</p>
-              <p>1933 Westwood Blvd, Los Angeles, CA 90025</p>
+              <p>2370 Westwood Blvd. Ste. F, Los Angeles, CA 90064</p>
               <p>
                 Phone:{" "}
                 <a href="tel:+13103605060" className="text-primary hover:underline font-medium">

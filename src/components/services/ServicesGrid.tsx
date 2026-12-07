@@ -31,13 +31,13 @@ const SERVICE_DATA = [
   },
   {
     title: "Infrastructure",
-    desc: "We ensures that your IT infrastructure is constantly optimized to deliver the dependable and highly accessible services that businesses require.",
+    desc: "We ensure that your IT infrastructure is constantly optimized to deliver the dependable and highly accessible services that businesses require.",
     icon: HardDrive,
     href: "/services/it-server-rooms",
   },
   {
     title: "Applications",
-    desc: "By supporting software and on-premise installations, We Provide Solutions ensures that programs are always optimized.",
+    desc: "By supporting software and on-premise installations, PCHelperTeam ensures that programs are always optimized.",
     icon: Layout,
     href: "/services/hardware-software-upgrades",
   }

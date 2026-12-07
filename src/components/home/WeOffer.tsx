@@ -7,18 +7,8 @@ import {
   Cable,
   Cloud,
   HeartHandshake,
-  Cpu,
   Smartphone,
-  Settings2,
-  FileJson,
   ShieldCheck,
-  MonitorSmartphone,
-  Network,
-  DatabaseZap,
-  Zap,
-  BarChart3,
-  Laptop,
-  Layers,
   Recycle,
   PhoneCall,
   BrainCircuit,
@@ -41,7 +31,7 @@ export const SERVICE_DATA = {
   Infrastructure: [
     {
       title: "IT & Server Rooms",
-      desc: "Your Operations with Professional IT & Server Room Management",
+      desc: "Optimize Your Operations with Professional IT & Server Room Management",
       color: "primary",
       icon: Server 
     },
@@ -97,13 +87,13 @@ export const SERVICE_DATA = {
     },
     {
       title: "Data Destruction & Medium Formatting",
-      desc: "Optimize your operations with efficient data flow and structured access.",
+      desc: "Secure Your Information with Professional Data Destruction & Formatting through Department of Defense regulations and standards!",
       color: "black",
       icon: Trash2 
     },
     {
       title: "Device & Asset Management",
-      desc: "Secure Your Information with Professional Data Destruction & Formatting through Department of Defense regulations and standards!",
+      desc: "Optimize Your Operations with Effective Device & Asset Management and structured inventory tracking.",
       color: "primary",
       icon: MonitorCog 
     }
@@ -156,7 +146,7 @@ export const SERVICE_DATA = {
     ,
     {
       title: "Data Flow & Access",
-      desc: "Your Operations with Efficient Data Flow & Access.",
+      desc: "Optimize Your Operations with Efficient Data Flow & Access.",
       color: "black",
       icon: Share2
     }
@@ -202,6 +192,7 @@ export default function CreativeTabs() {
             {tabs.map((tab) => (
               <button
                 key={tab}
+                type="button"
                 onClick={() => setActiveTab(tab)}
                 className={`relative px-4 md:px-8 py-3 text-xs md:text-sm font-bold uppercase tracking-widest transition-colors duration-300 whitespace-nowrap ${activeTab === tab ? 'text-white' : 'text-gray-dark hover:text-black'}`}
               >

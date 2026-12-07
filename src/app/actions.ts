@@ -27,10 +27,16 @@ function escapeHtml(value: string): string {
     .replace(/'/g, '&#39;');
 }
 
-function getField(formData: FormData, key: string, maxLength = 500): string {
+function getField(
+  formData: FormData,
+  key: string,
+  maxLength = 500,
+  singleLine = true
+): string {
   const raw = formData.get(key);
   if (typeof raw !== 'string') return '';
-  return raw.trim().slice(0, maxLength);
+  const normalized = singleLine ? raw.replace(/[\r\n]+/g, ' ') : raw;
+  return normalized.trim().slice(0, maxLength);
 }
 
 export async function sendEmail(formData: FormData): Promise<ActionResult> {
@@ -49,7 +55,7 @@ export async function sendEmail(formData: FormData): Promise<ActionResult> {
       !rawService || rawService === 'Select your Industry'
         ? 'General'
         : rawService;
-    const message = getField(formData, 'message', 5000);
+    const message = getField(formData, 'message', 5000, false);
 
     if (!name) {
       return { success: false, error: 'Please enter your name.' };
@@ -145,7 +151,7 @@ export async function sendRecommendation(
 
     const name = getField(formData, 'name', 120);
     const friendEmail = getField(formData, 'friend_email', 200);
-    const message = getField(formData, 'message', 5000);
+    const message = getField(formData, 'message', 5000, false);
 
     if (!name) {
       return { success: false, error: 'Please enter your name.' };
